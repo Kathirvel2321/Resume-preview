@@ -22,3 +22,7 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #555;         /* color when hovered */
 }
+
+.list{
+  @apply dark:bg-[#342d4a] text-white
+}

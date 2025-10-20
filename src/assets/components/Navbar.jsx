@@ -26,7 +26,7 @@ const Navbar = () => {
           />
         </div>
         <button className="btn md:text-base text-xs bg-blue-800 font-bold duration-300 hover:bg-blue-600 rounded-sm md:rounded-xl     p-1 md:py-2 md:px-3 ">
-          Create My Resume
+          New Resume
         </button>
       </>
     );
