@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "../components/Navbar";
-
+import { Link } from "react-router-dom";
 const Customization = () => {
   return (
     <div className="relative min-h-screen overflow-hidden bg-gradient-to-r from-[#131022] to-[#21173b]">
@@ -89,9 +89,11 @@ const Customization = () => {
         </div>
 
         <div className=" order-5 flex justify-center items-start md:-mt-7">
+            <Link to="/upload">
             <button className="btn md:text-base text-sm bg-blue-800 font-bold duration-300 hover:bg-blue-600 hover:scale-105 rounded-sm md:rounded-xl px=10 p-2 py-2 md:px-40    ">
                 <img src="	https://hugeicons.com/_next/image?url=https%3A%2F%…e-02-stroke-rounded%403x.webp%3Fv%3D3.0&w=64&q=75" className="w-5 inline" alt="" /><span className="text-white">Download</span>
             </button>
+            </Link>
         </div>
       </div>
     </div>
